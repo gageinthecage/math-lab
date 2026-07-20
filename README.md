@@ -4,24 +4,6 @@ A searchable, categorized database of competition mathematics — currently seed
 **1995–2025 William Lowell Putnam Competitions** (372 problems, statements and full solutions
 transcribed verbatim from [Kiran Kedlaya's Putnam Archive](https://kskedlaya.org/putnam-archive/)).
 
-It is a static single-page app: plain HTML/CSS/JS, no build step, no backend. All content
-lives in one JSON file (`data/problems.json`), so growing the database to hundreds of
-problems means appending to that file — **no code changes needed**. Math renders with a
-vendored copy of [KaTeX](https://katex.org/) (works offline; no CDN).
-
-## Running locally
-
-The app loads `data/problems.json` with `fetch()`, which browsers block on `file://` pages,
-so serve the folder over HTTP:
-
-```bash
-cd math-lab
-npm start                     # runs: py -m http.server 8000
-# or directly:  py -m http.server 8000   (python -m http.server on Mac/Linux)
-# or:           npx serve
-```
-
-then open <http://localhost:8000>. (Stop the server with Ctrl-C when done.)
 
 ## Project layout
 
