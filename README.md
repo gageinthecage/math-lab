@@ -1,7 +1,7 @@
 # Math Lab
 
 A searchable, categorized database of competition mathematics — currently seeded with the
-**2023–2025 William Lowell Putnam Competitions** (36 problems, statements and full solutions
+**1995–2025 William Lowell Putnam Competitions** (372 problems, statements and full solutions
 transcribed verbatim from [Kiran Kedlaya's Putnam Archive](https://kskedlaya.org/putnam-archive/)).
 
 It is a static single-page app: plain HTML/CSS/JS, no build step, no backend. All content
@@ -97,7 +97,7 @@ view (search, categories, year filters, counts).
 
 ### How the seed data was produced
 
-The 2023–2025 sets were extracted from the archive's LaTeX sources (`2023.tex`/`2023s.tex`, …),
+The 1995–2025 sets were extracted from the archive's LaTeX sources (`1995.tex`/`1995.tex`, …),
 normalized to KaTeX-compatible LaTeX (custom macros expanded, `align*` → `aligned`, delimiters
 standardized), then cross-checked against the sources sentence-by-sentence and finally
 machine-checked so that every formula compiles in KaTeX. Entries are marked `"verified": true`;
