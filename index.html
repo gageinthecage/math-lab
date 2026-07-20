@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Lab — Competition Mathematics Database</title>
+  <meta name="description" content="A searchable, categorized database of competition math problems with full solutions — Putnam and more.">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%233b4bd8'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%E2%88%AE%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/">
+        <span class="logo" id="logo" aria-hidden="true"></span>
+        <span class="brand-name">Math Lab</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/problems" data-nav="problems">Problems</a>
+        <a href="#/categories" data-nav="categories">Categories</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="site-main">
+    <div class="loading">Loading problem database…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">Problem set is seeded with examples; full corpus to be imported from verified sources.</p>
+      <p class="footer-attrib">
+        Putnam problems &copy; Mathematical Association of America. Statements and solutions sourced from
+        <a href="https://kskedlaya.org/putnam-archive/" target="_blank" rel="noopener">Kiran Kedlaya&rsquo;s Putnam Archive</a>;
+        solutions by Manjul Bhargava, Kiran Kedlaya, and Lenny Ng are unofficial.
+      </p>
+    </div>
+  </footer>
+
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

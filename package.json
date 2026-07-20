@@ -1,0 +1,13 @@
+{
+  "name": "math-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Math Lab — a searchable, categorized database of competition math problems with full solutions.",
+  "scripts": {
+    "start": "py -m http.server 8000",
+    "validate": "node scripts/validate_problems.mjs"
+  },
+  "devDependencies": {
+    "katex": "^0.18.0"
+  }
+}
